@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pack Sensi FF</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 420px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      text-shadow: 0 0 6px #00ffcc;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 15px;
+      box-shadow: 0 0 12px rgba(0,255,200,0.25);
+    }
+
+    .benefits {
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    .benefits li {
+      margin: 8px 0;
+    }
+
+    .btn {
+      display: block;
+      margin-top: 18px;
+      padding: 14px;
+      background: linear-gradient(90deg, #00ffcc, #00ccff);
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,255,255,0.6);
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>PACK SENSI + PAINEL FF</h1>
+
+    <!-- VÍDEO DO YOUTUBE -->
+    <iframe
+      width="100%"
+      height="260"
+      src="https://www.youtube.com/embed/nqn6ofroBEw"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      style="border-radius:14px; margin-top:10px;">
+    </iframe>
+
+    <div class="card">
+      <p><b>Quer dar mais capa no Free Fire?</b></p>
+
+      <ul class="benefits">
+        <li>🎯 Sensibilidade testada</li>
+        <li>⚡ Painel fácil de usar</li>
+        <li>📱 Funciona em celular fraco</li>
+        <li>🔥 Melhora a precisão</li>
+        <li>💎 Atualizado</li>
+      </ul>
+
+      <!-- SEU LINK DE PAGAMENTO AQUI -->
+      <a href="https://pay.kiwify.com.br/R1J4rnE" class="btn">
+        COMPRAR PACK AGORA
+      </a>
+    </div>
+
+    <footer>
+      © 2026 • Conteúdo digital
+    </footer>
+
+  </div>
+
+</body>
+</html>
